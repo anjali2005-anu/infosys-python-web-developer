@@ -1,18 +1,23 @@
-import socket
+'''import socket
 
-# Create socket
-client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-# Connect to server
-client.connect(('localhost', 12345))
+server.bind(("localhost", 12345))
 
-# Send message
-client.send("Hello Server".encode())
+server.listen(1)
 
-# Receive response
-data = client.recv(1024)
+print("Server is waiting...")
 
-print("Server:", data.decode())
+conn, addr = server.accept()
 
-# Close connection
-client.close()
+print("Connected with:", addr)
+
+data = conn.recv(1024)
+
+print("Client:", data.decode())
+
+conn.send("Hello Client!".encode())
+
+conn.close()
+server.close()
+'''
