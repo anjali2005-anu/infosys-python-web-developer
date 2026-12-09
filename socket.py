@@ -109,3 +109,16 @@ validate_age("21")
 validate_phone("9876543210")
 validate_date("09-12-2026")
 validate_hashtag("#Python123")   
+
+
+# Open file
+f = open("data.txt", "r")
+
+# Read file
+content = f.read()
+
+# Print content
+print(content)
+
+# Close file
+f.close()
