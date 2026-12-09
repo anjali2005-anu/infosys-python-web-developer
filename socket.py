@@ -32,3 +32,17 @@ if re.search(pattern, text):
     print("String starts with Hello")
 else:
     print("String does not start with Hello")
+
+
+
+#email validation  in regular expression    
+import re
+
+email = input("Enter your email: ")
+
+pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+
+if re.match(pattern, email):
+    print("Valid Email")
+else:
+    print("Invalid Email")    
