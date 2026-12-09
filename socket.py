@@ -21,3 +21,14 @@ conn.send("Hello Client!".encode())
 conn.close()
 server.close()
 '''
+#regular expression
+import re
+
+text = "Hello World"
+
+pattern = r"^Hello"
+
+if re.search(pattern, text):
+    print("String starts with Hello")
+else:
+    print("String does not start with Hello")
